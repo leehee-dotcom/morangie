@@ -534,7 +534,7 @@ a:hover {
   font-weight: 600;
 }
 
-.post > p:first-of-type::first-letter {
+.post p.intro::first-letter {
   font-family: var(--serif);
   float: left;
   font-size: 3.35rem;
@@ -844,7 +844,7 @@ a:hover {
     grid-template-columns: 1fr;
     gap: 1.4rem;
   }
-  .post > p:first-of-type::first-letter {
+  .post p.intro::first-letter {
     font-size: 2.9rem;
   }
 }
