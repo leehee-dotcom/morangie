@@ -1,0 +1,85 @@
+# Seoul Girl's Edit
+
+A small English-language journal about Korean beauty, home and pantry products, written from
+Seoul for readers shopping from the US and elsewhere. Published as a static site with GitHub
+Pages — no build step, no framework, no tracker.
+
+**Live site:** https://leehee-dotcom.github.io/seoul-girls-edit/
+
+---
+
+## What is in here
+
+```
+index.html                 Home page: hero, category filter, post cards
+posts/
+  lazy-korean-pantry-staples.html   Post 01 — K-Food (the first article)
+about.html                 About & Disclosure (FTC affiliate disclosure, privacy)
+feed.xml                   RSS 2.0 feed
+sitemap.xml                Sitemap for search engines
+robots.txt                 Crawl rules + sitemap pointer
+assets/css/style.css       The whole design (warm ivory editorial theme, responsive)
+assets/js/config.js        ★ the only file to edit for affiliate links
+assets/js/site.js          Builds product links from config.js + powers the category filter
+assets/img/                OpenGraph cards (1200×630)
+.nojekyll                  Tells GitHub Pages to serve files as-is
+```
+
+Plain HTML/CSS/JS. Nothing to compile: what is in the repository is what GitHub Pages serves.
+
+## Turning on affiliate links (one place, once)
+
+Open `assets/js/config.js`:
+
+| Field | What goes in it |
+| --- | --- |
+| `affiliates.amazon.tag` | Your Amazon Associates tracking ID, e.g. `seoulgirlsedit-20` |
+| `affiliates.yesstyle.linkTemplate` | Your YesStyle affiliate link, with `{query}` where the search term belongs |
+| `affiliates.oliveyoung.linkTemplate` | Your Olive Young Global partner link, same `{query}` placeholder |
+| `products.<key>.asin` | Optional: an exact Amazon ASIN per product (otherwise a search link is used) |
+
+Every "Check price" button on the site is an `<a data-product="…">` element. `site.js` reads
+`config.js` at page load and writes the final URL, adding `?tag=` for Amazon and your template
+for the others. Paste a code and every existing and future post picks it up — nothing else to
+change. Each button gets `rel="sponsored nofollow noopener"` and opens in a new tab.
+
+Where a retailer has no template yet, that product's button falls back to an Amazon search, so
+the site never shows a dead link.
+
+## Publishing a new post
+
+1. Duplicate `posts/lazy-korean-pantry-staples.html` and rename it, e.g. `posts/weeknight-skincare.html`.
+2. Change: `<title>`, `meta description`, `canonical`, the `og:*` and `twitter:*` values, the
+   `BlogPosting` JSON-LD block, the kicker, title, dek and date.
+3. Keep the disclosure box as the first element inside `<article class="post">`. Every post with
+   affiliate links carries it, above the first paragraph.
+4. Product buttons: `<a class="buy" data-product="buldak-carbonara" href="…">Check price on Amazon</a>`,
+   and add that product's key to `products` in `config.js` if it is new.
+5. Add a card for it on `index.html` (`data-category="beauty|living|food"`).
+6. Add the URL to `sitemap.xml` and an `<item>` to `feed.xml`.
+7. Commit and push to `main`. GitHub Pages republishes within a minute or two.
+
+## GitHub Pages settings
+
+Settings → Pages → Source: **Deploy from a branch**, Branch: `main`, folder: `/ (root)`.
+
+The project-site address is `https://leehee-dotcom.github.io/seoul-girls-edit/`. All internal
+links are relative, so the site works at that subpath and would also work at a custom domain
+without changes. If a custom domain is added later, update the absolute URLs in the canonical,
+OpenGraph, sitemap and feed files (search for `leehee-dotcom.github.io`).
+
+## House rules for this site
+
+- **No personal information, ever.** No real name, email address, phone number, home address or
+  photo of the author appears anywhere in this repository — only the pen name "Seoul Girl's Edit"
+  and the city, Seoul. Keep it that way when adding posts.
+- Honest reviews only: write about products actually used; say so when something was gifted or
+  sponsored; do not invent star ratings.
+- Disclose affiliate links at the top of every monetised post (FTC 16 CFR Part 255).
+
+## Preview locally
+
+```
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
