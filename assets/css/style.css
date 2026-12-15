@@ -52,6 +52,11 @@ img {
   display: block;
 }
 
+/* the filter hides cards with the hidden attribute; keep display rules from overriding it */
+[hidden] {
+  display: none !important;
+}
+
 a {
   color: var(--accent-dark);
   text-decoration-thickness: 1px;
