@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leehee-dotcom.github.io/seoul-girls-edit/sitemap.xml
+Sitemap: https://leehee-dotcom.github.io/morangie/sitemap.xml

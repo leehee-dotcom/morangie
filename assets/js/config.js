@@ -19,7 +19,7 @@
 window.SGE = {
   site: {
     name: "Seoul Girl's Edit",
-    url: "https://leehee-dotcom.github.io/seoul-girls-edit"
+    url: "https://leehee-dotcom.github.io/morangie"
   },
 
   affiliates: {

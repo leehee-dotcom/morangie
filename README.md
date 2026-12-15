@@ -4,7 +4,7 @@ A small English-language journal about Korean beauty, home and pantry products, 
 Seoul for readers shopping from the US and elsewhere. Published as a static site with GitHub
 Pages — no build step, no framework, no tracker.
 
-**Live site:** https://leehee-dotcom.github.io/seoul-girls-edit/
+**Live site:** https://leehee-dotcom.github.io/morangie/
 
 ---
 
@@ -63,7 +63,7 @@ the site never shows a dead link.
 
 Settings → Pages → Source: **Deploy from a branch**, Branch: `main`, folder: `/ (root)`.
 
-The project-site address is `https://leehee-dotcom.github.io/seoul-girls-edit/`. All internal
+The project-site address is `https://leehee-dotcom.github.io/morangie/`. All internal
 links are relative, so the site works at that subpath and would also work at a custom domain
 without changes. If a custom domain is added later, update the absolute URLs in the canonical,
 OpenGraph, sitemap and feed files (search for `leehee-dotcom.github.io`).
