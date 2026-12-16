@@ -14,6 +14,7 @@ Pages — no build step, no framework, no tracker.
 index.html                 Home page: hero, category filter, post cards
 posts/
   lazy-korean-pantry-staples.html   Post 01 — K-Food (the first article)
+  three-step-bathroom-shelf.html    Post 02 — K-Beauty (three-step routine)
 about.html                 About & Disclosure (FTC affiliate disclosure, privacy)
 feed.xml                   RSS 2.0 feed
 sitemap.xml                Sitemap for search engines
@@ -84,3 +85,7 @@ OpenGraph, sitemap and feed files (search for `leehee-dotcom.github.io`).
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
+
+## Image credits
+
+Post 02 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #7303862 by Cup of Couple (hero), #7281282 by kaboompics (cleanser), #6663469 by Arina Krasnikova (sunscreen).
