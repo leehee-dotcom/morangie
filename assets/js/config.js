@@ -57,6 +57,18 @@ window.SGE = {
     "coleology-cutting-jelly": {
       asin: "",
       query: "FOODOLOGY Coleology cutting stick jelly pomegranate"
+    },
+    "round-lab-dokdo-cleanser": {
+      asin: "",
+      query: "Round Lab 1025 Dokdo Cleanser"
+    },
+    "torriden-dive-in-serum": {
+      asin: "",
+      query: "Torriden DIVE IN Low Molecular Hyaluronic Acid Serum"
+    },
+    "boj-relief-sun": {
+      asin: "",
+      query: "Beauty of Joseon Relief Sun Rice Probiotics"
     }
   }
 };
