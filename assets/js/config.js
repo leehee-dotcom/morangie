@@ -24,7 +24,7 @@ window.SGE = {
 
   affiliates: {
     amazon: {
-      tag: "",                       // ← paste e.g. "seoulgirlsedit-20"
+      tag: "seoulgirlsedi-20",       // ← Amazon Associates Store ID
       domain: "www.amazon.com"       // US storefront; keep this for US/global readers
     },
     yesstyle: {
