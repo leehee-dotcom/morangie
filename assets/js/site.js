@@ -1,8 +1,12 @@
 /* Seoul Girl's Edit — small site script.
    1. Builds every affiliate link from assets/js/config.js
    2. Powers the All / Beauty / Living / Food filter on the home page
+   3. Sends anonymous, cookie-free visit and Amazon click counts to a public
+      counter (Abacus) for the personal admin dashboard — just a number goes
+      out: no ids, no cookies, no personal data.
    No cookies of our own and no third-party calls beyond Google Analytics
-   (see the gtag snippet in each page head) and the retailer you click. */
+   (see the gtag snippet in each page head), the counter, and the retailer
+   you click. */
 
 (function () {
   "use strict";
@@ -113,10 +117,79 @@
     });
   }
 
+  /* ------------------------------------------------------------ counters */
+  var COUNTER_BASE = "https://abacus.jasoncameron.dev/hit/seoulgirlsedit-morangie/";
+  var CLICK_KEYS = {
+    "buldak-carbonara": "click_buldak",
+    "yopokki-tteokbokki-cup": "click_yopokki",
+    "roasted-seaweed-snacks": "click_seaweed",
+    "hetbahn-instant-rice": "click_hetbahn",
+    "coleology-cutting-jelly": "click_coleology",
+    "round-lab-dokdo-cleanser": "click_dokdo",
+    "torriden-dive-in-serum": "click_torriden",
+    "boj-relief-sun": "click_boj"
+  };
+
+  function isBot() {
+    return /bot|crawl|spider|headless/i.test(navigator.userAgent || "");
+  }
+
+  function hit(key) {
+    if (!key) return;
+    var url = COUNTER_BASE + encodeURIComponent(key);
+    try {
+      if (window.fetch) {
+        window.fetch(url, { mode: "no-cors", keepalive: true, cache: "no-store" }).catch(function () {});
+      } else if (navigator.sendBeacon) {
+        navigator.sendBeacon(url);
+      }
+    } catch (e) {}
+  }
+
+  function firstInSession(key) {
+    try {
+      var k = "sge_pv_" + key;
+      if (sessionStorage.getItem(k) === "1") return false;
+      sessionStorage.setItem(k, "1");
+    } catch (e) {}
+    return true;
+  }
+
+  function postKey() {
+    var path = location.pathname || "";
+    if (path.indexOf("lazy-korean-pantry-staples") !== -1) return "post_pantry";
+    if (path.indexOf("three-step-bathroom-shelf") !== -1) return "post_beauty";
+    return "";
+  }
+
+  function trackPageview() {
+    if (isBot()) return;
+    if (firstInSession("pageviews")) hit("pageviews");
+    var pk = postKey();
+    if (pk && firstInSession(pk)) hit(pk);
+  }
+
+  function wireClickCounts() {
+    document.addEventListener("click", function (ev) {
+      var el = ev.target;
+      while (el && el.nodeType === 1 && !el.getAttribute("data-product")) {
+        el = el.parentNode;
+      }
+      if (!el || el.nodeType !== 1) return;
+      if ((el.getAttribute("data-store") || "amazon") !== "amazon") return;
+      if (isBot()) return;
+      hit("amazon_clicks");
+      var key = el.getAttribute("data-product");
+      if (CLICK_KEYS[key]) hit(CLICK_KEYS[key]);
+    }, true);
+  }
+
   function init() {
     wireProductLinks();
     wireFilters();
     stampYear();
+    trackPageview();
+    wireClickCounts();
   }
 
   if (document.readyState === "loading") {
