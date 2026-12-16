@@ -58,8 +58,12 @@ the site never shows a dead link.
 4. Product buttons: `<a class="buy" data-product="buldak-carbonara" href="…">Check price on Amazon</a>`,
    and add that product's key to `products` in `config.js` if it is new.
 5. Add a card for it on `index.html` (`data-category="beauty|living|food"`).
-6. Add the URL to `sitemap.xml` and an `<item>` to `feed.xml`.
-7. Commit and push to `main`. GitHub Pages republishes within a minute or two.
+6. Copy the post's furniture: the sticky **jump bar** (`<div class="qjump">` with one chip per
+   section), the **Where to buy** recap (`#where-to-buy`), the **Quick answers** section with a
+   matching `FAQPage` JSON-LD block in `<head>`, the **Read next** card pointing at the previous
+   post, and the **Save this edit** row (Pinterest pin link + `data-copy-link` button).
+7. Add the URL to `sitemap.xml` and an `<item>` to `feed.xml`.
+8. Commit and push to `main`. GitHub Pages republishes within a minute or two.
 
 ## GitHub Pages settings
 
