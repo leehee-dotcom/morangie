@@ -111,6 +111,128 @@
     });
   }
 
+  /* ------------------------------------------------- save & share row */
+  function toastFor(btn) {
+    var box = btn.closest ? btn.closest("[data-share]") : null;
+    return box ? box.querySelector("[data-toast]") : null;
+  }
+
+  function showToast(el, message) {
+    if (!el) return;
+    el.textContent = message;
+    el.classList.add("is-on");
+    clearTimeout(el._t);
+    el._t = setTimeout(function () {
+      el.classList.remove("is-on");
+    }, 2600);
+  }
+
+  function legacyCopy(text) {
+    var box = document.createElement("textarea");
+    box.value = text;
+    box.setAttribute("readonly", "");
+    box.style.position = "fixed";
+    box.style.top = "-1000px";
+    box.style.opacity = "0";
+    document.body.appendChild(box);
+    box.select();
+    var ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (e) {
+      ok = false;
+    }
+    document.body.removeChild(box);
+    return ok;
+  }
+
+  function wireShare() {
+    var btns = document.querySelectorAll("[data-copy-link]");
+    Array.prototype.forEach.call(btns, function (btn) {
+      btn.addEventListener("click", function () {
+        var url = btn.getAttribute("data-copy-link") || location.href.split("#")[0];
+        var toast = toastFor(btn);
+
+        function finish(ok) {
+          showToast(toast, ok ? "Link copied — thank you 🌷" : "Copy the address in your browser bar");
+          if (window.gtag) {
+            window.gtag("event", "share_copy", { page: location.pathname });
+          }
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(
+            function () {
+              finish(true);
+            },
+            function () {
+              finish(legacyCopy(url));
+            }
+          );
+        } else {
+          finish(legacyCopy(url));
+        }
+      });
+    });
+  }
+
+  /* -------------------------------------------------- sticky quick jump */
+  function wireJump() {
+    var bar = document.querySelector("[data-qjump]");
+    if (!bar) return;
+    var head = document.querySelector(".post-head");
+    var hero = document.querySelector(".post-hero");
+    var tail = document.querySelector(".site-footer");
+    var mark = head || hero;
+    if (!mark) return;
+
+    var isOn = false;
+    var reading = false;
+    var queued = false;
+
+    function measure() {
+      var start = mark.offsetTop + mark.offsetHeight - 90;
+      var end = tail ? tail.offsetTop - 60 : Infinity;
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var past = y > start;
+
+      /* once the post is behind us the masthead stays out of the way, even
+         after the bar has hidden itself again near the footer */
+      if (past !== reading) {
+        reading = past;
+        document.body.classList.toggle("is-reading", reading);
+      }
+
+      var want = past && y + window.innerHeight < end;
+      if (want !== isOn) {
+        isOn = want;
+        bar.classList.toggle("is-on", isOn);
+      }
+    }
+
+    var nextFrame =
+      window.requestAnimationFrame
+        ? function (fn) {
+            window.requestAnimationFrame(fn);
+          }
+        : function (fn) {
+            setTimeout(fn, 120);
+          };
+
+    function onScroll() {
+      if (queued) return;
+      queued = true;
+      nextFrame(function () {
+        queued = false;
+        measure();
+      });
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    measure();
+  }
+
   function stampYear() {
     Array.prototype.forEach.call(document.querySelectorAll("[data-year]"), function (el) {
       el.textContent = String(new Date().getFullYear());
@@ -187,6 +309,8 @@
   function init() {
     wireProductLinks();
     wireFilters();
+    wireShare();
+    wireJump();
     stampYear();
     trackPageview();
     wireClickCounts();
