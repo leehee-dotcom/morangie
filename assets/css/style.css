@@ -520,7 +520,7 @@ a:hover {
 }
 
 /* affiliate notice parked at the end of a post */
-.disclosure--end {
+.post p.disclosure--end {
   margin: 2.2rem 0 0;
   max-width: none;
   font-size: 0.84rem;
