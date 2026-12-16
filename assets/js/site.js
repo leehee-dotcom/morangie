@@ -1,7 +1,8 @@
 /* Seoul Girl's Edit — small site script.
    1. Builds every affiliate link from assets/js/config.js
    2. Powers the All / Beauty / Living / Food filter on the home page
-   No analytics, no cookies, no third-party calls beyond the retailer you click. */
+   No cookies of our own and no third-party calls beyond Google Analytics
+   (see the gtag snippet in each page head) and the retailer you click. */
 
 (function () {
   "use strict";
