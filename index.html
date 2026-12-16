@@ -74,20 +74,29 @@
 
 <main id="main">
   <section class="hero">
-    <div class="wrap">
-      <p class="hero__dateline">
-        <span>Issue 01</span>
-        <span class="rule" aria-hidden="true"></span>
-        <span>Seoul, Korea</span>
-      </p>
-      <h1 class="hero__title">Things that actually live in my kitchen, my bathroom shelf, and my tote bag.</h1>
-      <p class="hero__lede">No press samples, no twelve-step fantasy. Just Korean products I buy with my own money and use until they are empty — plus the small Seoul-specific tricks that make them worth ordering from abroad.</p>
-      <div class="hero__meta">
-        <span>Beauty</span>
-        <span>Living</span>
-        <span>Food</span>
-        <span>Updated December 2026</span>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="hero__dateline">
+          <span>Issue 01</span>
+          <span class="rule" aria-hidden="true"></span>
+          <span>Seoul, Korea</span>
+        </p>
+        <h1 class="hero__title">Things that actually live in my kitchen, my bathroom shelf, and my tote bag.</h1>
+        <p class="hero__lede">No press samples, no twelve-step fantasy. Just Korean products I buy with my own money and use until they are empty — plus the small Seoul-specific tricks that make them worth ordering from abroad.</p>
+        <div class="hero__meta">
+          <span>Beauty</span>
+          <span>Living</span>
+          <span>Food</span>
+          <span>Updated December 2026</span>
+        </div>
       </div>
+      <figure class="hero__figure">
+        <picture>
+          <source srcset="assets/img/hero-seoul-kitchen.webp" type="image/webp">
+          <img src="assets/img/hero-seoul-kitchen.jpg" alt="A small still life on ivory linen: a bowl of steamed white rice, folded sheets of roasted seaweed, a dish of gochujang, a copper spoon and a few dried chillies." width="900" height="1125" fetchpriority="high" decoding="async">
+        </picture>
+        <figcaption class="hero__caption">Seoul, December — the shelf that feeds me</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -103,8 +112,11 @@
 
       <div class="posts__grid">
         <article class="card" data-category="food">
-          <div class="card__media">
-            <span aria-hidden="true">🌶️🍚</span>
+          <div class="card__media card__media--photo">
+            <picture>
+              <source srcset="assets/img/pantry-staples-hero.webp" type="image/webp">
+              <img src="assets/img/pantry-staples-hero.jpg" alt="Five Korean pantry staples laid out on warm paper: a cup of Buldak carbonara ramen, a bowl of tteokbokki, a stack of roasted seaweed sheets, a bowl of rice, dried chillies and a jelly stick." width="1122" height="748" loading="lazy" decoding="async">
+            </picture>
             <span class="card__kicker">Food</span>
           </div>
           <div class="card__body">
