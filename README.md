@@ -51,8 +51,9 @@ the site never shows a dead link.
 1. Duplicate `posts/lazy-korean-pantry-staples.html` and rename it, e.g. `posts/weeknight-skincare.html`.
 2. Change: `<title>`, `meta description`, `canonical`, the `og:*` and `twitter:*` values, the
    `BlogPosting` JSON-LD block, the kicker, title, dek and date.
-3. Keep the disclosure box as the first element inside `<article class="post">`. Every post with
-   affiliate links carries it, above the first paragraph.
+3. Keep the disclosure as the first element inside `<article class="post">`: one quiet grey line
+   (`<p class="disclosure">`), above the first paragraph. No box, no tint — it has to be readable
+   without shouting over the writing. Every post with affiliate links carries it.
 4. Product buttons: `<a class="buy" data-product="buldak-carbonara" href="…">Check price on Amazon</a>`,
    and add that product's key to `products` in `config.js` if it is new.
 5. Add a card for it on `index.html` (`data-category="beauty|living|food"`).

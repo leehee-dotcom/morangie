@@ -505,25 +505,24 @@ a:hover {
 
 /* ------------------------------------------------------------- disclosure */
 
-.disclosure {
-  background: var(--blush);
-  border-left: 3px solid var(--accent);
-  padding: 1rem 1.15rem;
-  margin: 0 0 2.2rem;
-  font-size: 0.9rem;
-  color: #53372c;
-  border-radius: 0 3px 3px 0;
+/* The affiliate notice sits above the first paragraph, but as a single quiet
+   line — no box, no tint, no rule — so it does not shout over the writing. */
+.post p.disclosure {
+  max-width: var(--measure);
+  margin: 0 0 1.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: #6d6558;
 }
 
-.disclosure strong {
-  font-weight: 600;
-}
-
-/* affiliate notice parked at the end of a post */
-.post p.disclosure--end {
-  margin: 2.2rem 0 0;
-  max-width: none;
-  font-size: 0.84rem;
+.post p.disclosure strong {
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  color: var(--ink-2);
 }
 
 /* -------------------------------------------------------------- post page */
