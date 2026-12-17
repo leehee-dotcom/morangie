@@ -249,7 +249,15 @@
     "coleology-cutting-jelly": "click_coleology",
     "round-lab-dokdo-cleanser": "click_dokdo",
     "torriden-dive-in-serum": "click_torriden",
-    "boj-relief-sun": "click_boj"
+    "boj-relief-sun": "click_boj",
+    "shin-black-cup": "click_ramen_shin",
+    "buldak-carbonara-cup": "click_ramen_carbonara",
+    "jin-ramen-mild-cup": "click_ramen_jin",
+    "bibim-men-cup": "click_ramen_bibim",
+    "neoguri-cup": "click_ramen_neoguri",
+    "buldak-original-cup": "click_ramen_buldak",
+    "buldak-cheese-cup": "click_ramen_cheese",
+    "chapagetti-cup": "click_ramen_chapagetti"
   };
 
   function isBot() {
@@ -281,6 +289,7 @@
     var path = location.pathname || "";
     if (path.indexOf("lazy-korean-pantry-staples") !== -1) return "post_pantry";
     if (path.indexOf("three-step-bathroom-shelf") !== -1) return "post_beauty";
+    if (path.indexOf("korean-cup-noodles-ranked") !== -1) return "post_ramen";
     return "";
   }
 

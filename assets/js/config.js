@@ -69,6 +69,38 @@ window.SGE = {
     "boj-relief-sun": {
       asin: "",
       query: "Beauty of Joseon Relief Sun Rice Probiotics"
+    },
+    "shin-black-cup": {
+      asin: "B00BEIKRBY",
+      query: "Nongshim Shin Ramyun Black cup"
+    },
+    "buldak-carbonara-cup": {
+      asin: "B0C6SY23SP",
+      query: "Samyang Buldak Carbonara cup"
+    },
+    "jin-ramen-mild-cup": {
+      asin: "B0DRN45JW8",
+      query: "Ottogi Jin Ramen mild cup"
+    },
+    "bibim-men-cup": {
+      asin: "B07MJBPQZ5",
+      query: "Paldo Bibim Men cup"
+    },
+    "neoguri-cup": {
+      asin: "B09NQP8V61",
+      query: "Nongshim Neoguri cup"
+    },
+    "buldak-original-cup": {
+      asin: "B09LPXG9G4",
+      query: "Samyang Buldak original cup"
+    },
+    "buldak-cheese-cup": {
+      asin: "B0D143Q7KM",
+      query: "Samyang Buldak cheese cup"
+    },
+    "chapagetti-cup": {
+      asin: "B01COSPXWA",
+      query: "Nongshim Chapagetti cup"
     }
   }
 };

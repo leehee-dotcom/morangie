@@ -15,6 +15,7 @@ index.html                 Home page: hero, category filter, post cards
 posts/
   lazy-korean-pantry-staples.html   Post 01 — K-Food (the first article)
   three-step-bathroom-shelf.html    Post 02 — K-Beauty (three-step routine)
+  korean-cup-noodles-ranked.html    Post 03 — K-Food (cup noodles, ranked 1–8)
 about.html                 About & Disclosure (FTC affiliate disclosure, privacy)
 feed.xml                   RSS 2.0 feed
 sitemap.xml                Sitemap for search engines
@@ -93,3 +94,5 @@ python3 -m http.server 8000
 ## Image credits
 
 Post 02 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #7303862 by Cup of Couple (hero), #7281282 by kaboompics (cleanser), #6663469 by Arina Krasnikova (sunscreen).
+
+Post 03 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #32196404 (hero, ramyeon with metal chopsticks), #35064871 (shin-bowl topping shot), #29514695 (Ottogi Jin Ramen cup), #28947809 (Samyang cup).

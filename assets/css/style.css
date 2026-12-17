@@ -1501,6 +1501,10 @@ body.is-reading .masthead {
   color: var(--ink);
 }
 
+.readnext__card + .readnext__card {
+  margin-top: 0.7rem;
+}
+
 .readnext__card:hover {
   color: var(--ink);
   border-color: #dcc7b3;
