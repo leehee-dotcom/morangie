@@ -60,9 +60,12 @@ the site never shows a dead link.
    and add that product's key to `products` in `config.js` if it is new.
 5. Add a card for it on `index.html` (`data-category="beauty|living|food"`).
 6. Copy the post's furniture: the sticky **jump bar** (`<div class="qjump">` with one chip per
-   section), the **Where to buy** recap (`#where-to-buy`), the **Quick answers** section with a
-   matching `FAQPage` JSON-LD block in `<head>`, the **Read next** card pointing at the previous
-   post, and the **Save this edit** row (Pinterest pin link + `data-copy-link` button).
+   section), the **Korean phrase** block (`<aside class="kphrase">`, placed between the
+   `.post-head` block and `.post-hero` — one phrase tied to the post's subject: the word in
+   Hangul with `lang="ko"`, its romanisation, the English meaning, and a line on when it is
+   actually said), the **Where to buy** recap (`#where-to-buy`), the **Quick answers** section
+   with a matching `FAQPage` JSON-LD block in `<head>`, the **Read next** card pointing at the
+   previous post, and the **Save this edit** row (Pinterest pin link + `data-copy-link` button).
 7. Add the URL to `sitemap.xml` and an `<item>` to `feed.xml`.
 8. Commit and push to `main`. GitHub Pages republishes within a minute or two.
 
@@ -83,6 +86,10 @@ OpenGraph, sitemap and feed files (search for `leehee-dotcom.github.io`).
 - Honest reviews only: write about products actually used; say so when something was gifted or
   sponsored; do not invent star ratings.
 - Disclose affiliate links at the top of every monetised post (FTC 16 CFR Part 255).
+- Every post opens with one Korean phrase a reader can use that week, not a textbook word:
+  pick the expression a local would actually say in the situation the post is about.
+- Korean text carries `lang="ko"` on every element that wraps it, so screen readers and search
+  engines read it as Korean; the display face comes from `--korean` in `style.css`.
 
 ## Preview locally
 
