@@ -1,8 +1,8 @@
-# Seoul Girl's Edit
+# The Seoul Issue
 
-A small English-language journal about Korean beauty, home and pantry products, written from
-Seoul for readers shopping from the US and elsewhere. Published as a static site with GitHub
-Pages — no build step, no framework, no tracker.
+A small English-language magazine about Korean beauty, home and pantry products, published
+from Seoul for readers shopping from the US and elsewhere. Published as a static site with
+GitHub Pages — no build step, no framework, no tracker.
 
 **Live site:** https://leehee-dotcom.github.io/morangie/
 
@@ -77,8 +77,8 @@ OpenGraph, sitemap and feed files (search for `leehee-dotcom.github.io`).
 ## House rules for this site
 
 - **No personal information, ever.** No real name, email address, phone number, home address or
-  photo of the author appears anywhere in this repository — only the pen name "Seoul Girl's Edit"
-  and the city, Seoul. Keep it that way when adding posts.
+  photo of the author appears anywhere in this repository — only the publication name
+  "The Seoul Issue" and the city, Seoul. Keep it that way when adding posts.
 - Honest reviews only: write about products actually used; say so when something was gifted or
   sponsored; do not invent star ratings.
 - Disclose affiliate links at the top of every monetised post (FTC 16 CFR Part 255).

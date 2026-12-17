@@ -1,4 +1,4 @@
-/* Seoul Girl's Edit — small site script.
+/* The Seoul Issue — small site script.
    1. Builds every affiliate link from assets/js/config.js
    2. Powers the All / Beauty / Living / Food filter on the home page
    3. Sends anonymous, cookie-free visit and Amazon click counts to a public
