@@ -265,7 +265,12 @@
     "banana-kick": "click_snack_banana",
     "shrimp-crackers": "click_snack_shrimp",
     "onion-rings": "click_snack_onion",
-    "homerun-ball": "click_snack_homerun"
+    "homerun-ball": "click_snack_homerun",
+    "teazen-kombucha-sunset": "click_elixir_kombucha",
+    "ottogi-honey-citron": "click_elixir_citron",
+    "osulloc-tangerine-blossom": "click_elixir_blossom",
+    "damtuh-corn-silk-tea": "click_elixir_cornsilk",
+    "ckj-pomegranate-ginseng": "click_elixir_ginseng"
   };
 
   function isBot() {
@@ -299,6 +304,7 @@
     if (path.indexOf("three-step-bathroom-shelf") !== -1) return "post_beauty";
     if (path.indexOf("korean-cup-noodles-ranked") !== -1) return "post_ramen";
     if (path.indexOf("korean-snacks-ranked") !== -1) return "post_snacks";
+    if (path.indexOf("elixir-era-korean-drinks") !== -1) return "post_elixir";
     return "";
   }
 

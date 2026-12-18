@@ -133,6 +133,26 @@ window.SGE = {
     "homerun-ball": {
       asin: "B0058FBYK2",
       query: "Haitai Homerun Ball chocolate"
+    },
+    "teazen-kombucha-sunset": {
+      asin: "B0DFGN8KJ1",
+      query: "TEAZEN Kombucha Sunset Bliss variety pack"
+    },
+    "ottogi-honey-citron": {
+      asin: "B017TY9LQI",
+      query: "Ottogi Honey Citron Tea 35 oz"
+    },
+    "osulloc-tangerine-blossom": {
+      asin: "B0F6T8KR75",
+      query: "OSULLOC Tangerine Blossom Tea"
+    },
+    "damtuh-corn-silk-tea": {
+      asin: "B0CN1VL2KS",
+      query: "Damtuh Korean Corn Silk Tea 100 count"
+    },
+    "ckj-pomegranate-ginseng": {
+      asin: "B0FPM6Q4GJ",
+      query: "CheongKwanJang Pomegranate with Korean Red Ginseng beauty drink"
     }
   }
 };

@@ -17,6 +17,7 @@ posts/
   three-step-bathroom-shelf.html    Post 02 — K-Beauty (three-step routine)
   korean-cup-noodles-ranked.html    Post 03 — K-Food (cup noodles, ranked 1–8)
   korean-snacks-ranked.html         Post 04 — K-Food (convenience-store snacks, ranked 1–8)
+  elixir-era-korean-drinks.html     Post 05 — K-Food (Elixir Era botanical drinks, 5 picks)
 about.html                 About & Disclosure (FTC affiliate disclosure, privacy)
 feed.xml                   RSS 2.0 feed
 sitemap.xml                Sitemap for search engines
@@ -106,3 +107,5 @@ Post 02 photographs are stock photos used under the Pexels License (free for com
 Post 03 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #32196404 (hero, ramyeon with metal chopsticks), #35064871 (shin-bowl topping shot), #29514695 (Ottogi Jin Ramen cup), #28947809 (Samyang cup).
 
 Post 04 photographs: Pexels License photos #36220303 by Alec Adriano (hero, Korean market snack shelves), #4964099 by kaboompics (corn chips), #13060679 by Srattha Nualsate (ridged potato chips), #5848620 by Polina Tankilevitch (prawn crackers), #35974876 by Szymon Shields (cream puffs); and Wikimedia Commons File:Pepero Almond Sticks (cropped).jpg by Evan-Amos, CC0 (Pepero Almond).
+
+Post 05 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #8329246 by Anna Pou (hero, glass teapot with herbs and honey), #10526110 by Ron Lach (peach drink), #6588622 by ROMAN ODINTSOV (citrus preserve jars), #7138775 by Julia Filirovska (blossom tea), #6569021 by Eva Bronzini (roasted grain tea), #8679376 by Timur Weber (pomegranate juice).
