@@ -1,5 +1,5 @@
 /* ============================================================================
-   The Seoul Issue — the ONLY file you edit to turn on affiliate links.
+   Seoul City — the ONLY file you edit to turn on affiliate links.
    ----------------------------------------------------------------------------
    Paste your codes below once. Every "Check price" button on the site reads
    this file, so nothing else needs to change when a link goes live.
@@ -18,7 +18,7 @@
 
 window.SGE = {
   site: {
-    name: "The Seoul Issue",
+    name: "Seoul City",
     url: "https://leehee-dotcom.github.io/morangie"
   },
 

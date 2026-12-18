@@ -1,4 +1,4 @@
-# The Seoul Issue
+# Seoul City
 
 A small English-language magazine about Korean beauty, home and pantry products, published
 from Seoul for readers shopping from the US and elsewhere. Published as a static site with
@@ -84,7 +84,7 @@ OpenGraph, sitemap and feed files (search for `leehee-dotcom.github.io`).
 
 - **No personal information, ever.** No real name, email address, phone number, home address or
   photo of the author appears anywhere in this repository — only the publication name
-  "The Seoul Issue" and the city, Seoul. Keep it that way when adding posts.
+  "Seoul City" and the city, Seoul. Keep it that way when adding posts.
 - Honest reviews only: write about products actually used; say so when something was gifted or
   sponsored; do not invent star ratings.
 - Disclose affiliate links at the top of every monetised post (FTC 16 CFR Part 255).
