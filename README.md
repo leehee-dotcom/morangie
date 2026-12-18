@@ -16,6 +16,7 @@ posts/
   lazy-korean-pantry-staples.html   Post 01 — K-Food (the first article)
   three-step-bathroom-shelf.html    Post 02 — K-Beauty (three-step routine)
   korean-cup-noodles-ranked.html    Post 03 — K-Food (cup noodles, ranked 1–8)
+  korean-snacks-ranked.html         Post 04 — K-Food (convenience-store snacks, ranked 1–8)
 about.html                 About & Disclosure (FTC affiliate disclosure, privacy)
 feed.xml                   RSS 2.0 feed
 sitemap.xml                Sitemap for search engines
@@ -103,3 +104,5 @@ python3 -m http.server 8000
 Post 02 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #7303862 by Cup of Couple (hero), #7281282 by kaboompics (cleanser), #6663469 by Arina Krasnikova (sunscreen).
 
 Post 03 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #32196404 (hero, ramyeon with metal chopsticks), #35064871 (shin-bowl topping shot), #29514695 (Ottogi Jin Ramen cup), #28947809 (Samyang cup).
+
+Post 04 photographs: Pexels License photos #36220303 by Alec Adriano (hero, Korean market snack shelves), #4964099 by kaboompics (corn chips), #13060679 by Srattha Nualsate (ridged potato chips), #5848620 by Polina Tankilevitch (prawn crackers), #35974876 by Szymon Shields (cream puffs); and Wikimedia Commons File:Pepero Almond Sticks (cropped).jpg by Evan-Amos, CC0 (Pepero Almond).

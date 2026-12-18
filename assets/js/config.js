@@ -101,6 +101,38 @@ window.SGE = {
     "chapagetti-cup": {
       asin: "B01COSPXWA",
       query: "Nongshim Chapagetti cup"
+    },
+    "turtle-chips-corn-soup": {
+      asin: "B07QKG6V2T",
+      query: "Orion Turtle Chips Corn Soup"
+    },
+    "honey-butter-chip": {
+      asin: "B015HFR1BI",
+      query: "Haitai Honey Butter Chip big size"
+    },
+    "pepero-almond": {
+      asin: "B0HF3SGBG8",
+      query: "Lotte Pepero Almond 8 pack"
+    },
+    "orion-choco-pie": {
+      asin: "B00325L5WM",
+      query: "Orion Choco Pie 12 pack"
+    },
+    "banana-kick": {
+      asin: "B08ZNW21ZQ",
+      query: "Nongshim Banana Kick big bag"
+    },
+    "shrimp-crackers": {
+      asin: "B093LRMCWD",
+      query: "Nongshim Shrimp Flavored Chips"
+    },
+    "onion-rings": {
+      asin: "B0923538ZV",
+      query: "Nongshim Onion Rings"
+    },
+    "homerun-ball": {
+      asin: "B0058FBYK2",
+      query: "Haitai Homerun Ball chocolate"
     }
   }
 };

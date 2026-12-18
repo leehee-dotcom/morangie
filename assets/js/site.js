@@ -257,7 +257,15 @@
     "neoguri-cup": "click_ramen_neoguri",
     "buldak-original-cup": "click_ramen_buldak",
     "buldak-cheese-cup": "click_ramen_cheese",
-    "chapagetti-cup": "click_ramen_chapagetti"
+    "chapagetti-cup": "click_ramen_chapagetti",
+    "turtle-chips-corn-soup": "click_snack_turtle",
+    "honey-butter-chip": "click_snack_honeybutter",
+    "pepero-almond": "click_snack_pepero",
+    "orion-choco-pie": "click_snack_chocopie",
+    "banana-kick": "click_snack_banana",
+    "shrimp-crackers": "click_snack_shrimp",
+    "onion-rings": "click_snack_onion",
+    "homerun-ball": "click_snack_homerun"
   };
 
   function isBot() {
@@ -290,6 +298,7 @@
     if (path.indexOf("lazy-korean-pantry-staples") !== -1) return "post_pantry";
     if (path.indexOf("three-step-bathroom-shelf") !== -1) return "post_beauty";
     if (path.indexOf("korean-cup-noodles-ranked") !== -1) return "post_ramen";
+    if (path.indexOf("korean-snacks-ranked") !== -1) return "post_snacks";
     return "";
   }
 
