@@ -270,7 +270,12 @@
     "ottogi-honey-citron": "click_elixir_citron",
     "osulloc-tangerine-blossom": "click_elixir_blossom",
     "damtuh-corn-silk-tea": "click_elixir_cornsilk",
-    "ckj-pomegranate-ginseng": "click_elixir_ginseng"
+    "ckj-pomegranate-ginseng": "click_elixir_ginseng",
+    "laneige-glaze-craze-lip-serum": "click_pixie_lipserum",
+    "unleashia-dazzle-tint": "click_pixie_dazzle",
+    "unleashia-glitterpedia": "click_pixie_glitter",
+    "vdl-lumilayer-primer": "click_pixie_primer",
+    "boj-glow-serum": "click_pixie_serum"
   };
 
   function isBot() {
@@ -305,6 +310,7 @@
     if (path.indexOf("korean-cup-noodles-ranked") !== -1) return "post_ramen";
     if (path.indexOf("korean-snacks-ranked") !== -1) return "post_snacks";
     if (path.indexOf("elixir-era-korean-drinks") !== -1) return "post_elixir";
+    if (path.indexOf("pixiedusted-korean-glow-beauty") !== -1) return "post_pixiedusted";
     return "";
   }
 

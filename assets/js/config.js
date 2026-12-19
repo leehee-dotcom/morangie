@@ -153,6 +153,26 @@ window.SGE = {
     "ckj-pomegranate-ginseng": {
       asin: "B0FPM6Q4GJ",
       query: "CheongKwanJang Pomegranate with Korean Red Ginseng beauty drink"
+    },
+    "laneige-glaze-craze-lip-serum": {
+      asin: "B0DSLX4G4Q",
+      query: "LANEIGE Glaze Craze Tinted Lip Serum Sugar Glaze"
+    },
+    "unleashia-dazzle-tint": {
+      asin: "B08SQF81FD",
+      query: "UNLEASHIA Non-Sticky Dazzle Tint No.4 Humming"
+    },
+    "unleashia-glitterpedia": {
+      asin: "B092D263ZR",
+      query: "UNLEASHIA Glitterpedia Eye Shadow Palette No.1 All of Glitter"
+    },
+    "vdl-lumilayer-primer": {
+      asin: "B07MYGX7M7",
+      query: "VDL Lumilayer Primer Glowy Finish"
+    },
+    "boj-glow-serum": {
+      asin: "B0F8LBX37X",
+      query: "Beauty of Joseon Glow Serum Propolis Niacinamide"
     }
   }
 };
