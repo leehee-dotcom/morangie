@@ -275,7 +275,12 @@
     "unleashia-dazzle-tint": "click_pixie_dazzle",
     "unleashia-glitterpedia": "click_pixie_glitter",
     "vdl-lumilayer-primer": "click_pixie_primer",
-    "boj-glow-serum": "click_pixie_serum"
+    "boj-glow-serum": "click_pixie_serum",
+    "aestura-atobarrier365-cream": "click_slumber_cream",
+    "biodance-bio-collagen-mask": "click_slumber_hydrogel",
+    "medicube-collagen-wrapping-mask": "click_slumber_wrap",
+    "laneige-water-sleeping-mask": "click_slumber_water",
+    "laneige-lip-sleeping-mask": "click_slumber_lip"
   };
 
   function isBot() {
@@ -311,6 +316,7 @@
     if (path.indexOf("korean-snacks-ranked") !== -1) return "post_snacks";
     if (path.indexOf("elixir-era-korean-drinks") !== -1) return "post_elixir";
     if (path.indexOf("pixiedusted-korean-glow-beauty") !== -1) return "post_pixiedusted";
+    if (path.indexOf("slumber-squads-korean-night-ritual") !== -1) return "post_slumber";
     return "";
   }
 

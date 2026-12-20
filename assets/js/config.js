@@ -173,6 +173,26 @@ window.SGE = {
     "boj-glow-serum": {
       asin: "B0F8LBX37X",
       query: "Beauty of Joseon Glow Serum Propolis Niacinamide"
+    },
+    "aestura-atobarrier365-cream": {
+      asin: "B09YDCCJBJ",
+      query: "AESTURA Atobarrier 365 Cream 80 ml ceramide"
+    },
+    "biodance-bio-collagen-mask": {
+      asin: "B0B2RM68G2",
+      query: "BIODANCE Bio-Collagen Real Deep Mask 4ea"
+    },
+    "medicube-collagen-wrapping-mask": {
+      asin: "B0BRMYHMS5",
+      query: "medicube Wrapping Mask Collagen overnight peel off"
+    },
+    "laneige-water-sleeping-mask": {
+      asin: "B0F7ZJQP4K",
+      query: "LANEIGE Water Sleeping Mask 70 ml"
+    },
+    "laneige-lip-sleeping-mask": {
+      asin: "B07XXPHQZK",
+      query: "LANEIGE Lip Sleeping Mask Berry 20 g"
     }
   }
 };

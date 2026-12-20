@@ -1808,3 +1808,202 @@ body.is-reading .masthead {
     transition: none;
   }
 }
+
+/* ------------------------------------------------------ quick pick cards */
+/* The three-second scan, added with post 07: skin problem first, then the
+   product, two good chips, one warning chip, and the Amazon button — all
+   above the long read. Phone first: one column, the button full width. */
+
+.quickpick {
+  margin: 0 0 2.8rem;
+  padding: 1.45rem 1.3rem 1.2rem;
+  background: linear-gradient(180deg, var(--paper) 0%, var(--blush-soft) 100%);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 5px;
+  box-shadow: var(--shadow-sm);
+}
+
+.post .quickpick__kicker {
+  margin: 0 0 0.4rem;
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+}
+
+.post h2.quickpick__title {
+  margin: 0 0 0.45rem;
+  font-size: clamp(1.55rem, 4.4vw, 2rem);
+  line-height: 1.08;
+}
+
+.post p.quickpick__lede {
+  margin: 0 0 1.05rem;
+  max-width: 52ch;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.quickpick__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.qp {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+  padding: 0.9rem 0.95rem 0.95rem;
+  background: var(--paper);
+  border: 1px solid var(--line-soft);
+  border-radius: 4px;
+}
+
+.qp__main {
+  min-width: 0;
+}
+
+.post .qp__need {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 0.3rem;
+  max-width: none;
+  font-size: 0.84rem;
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: 0.005em;
+  color: var(--accent-dark);
+}
+
+.qp__num {
+  flex: none;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  color: var(--accent-dark);
+  background: var(--accent-tint);
+  border: 1px solid #ecd3bf;
+  border-radius: 999px;
+  padding: 0.06rem 0.5rem 0.08rem;
+}
+
+.post .qp__name {
+  margin: 0 0 0.45rem;
+  max-width: none;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.qp__name a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+}
+
+.qp__name a:hover {
+  color: var(--accent-dark);
+  border-bottom-color: var(--accent);
+}
+
+.post .qp__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+  margin: 0;
+  max-width: none;
+}
+
+.qp__chip {
+  display: inline-block;
+  font-size: 0.73rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  padding: 0.15rem 0.5rem 0.17rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.qp__chip--plus {
+  color: #41503a;
+  background: #eef1e5;
+  border: 1px solid #d8dec8;
+}
+
+.qp__chip--warn {
+  color: var(--accent-dark);
+  background: var(--accent-tint);
+  border: 1px solid #ecd3bf;
+}
+
+.qp__buy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 46px;
+  padding: 0.72rem 1.05rem;
+  background: var(--accent);
+  color: var(--paper);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  box-shadow: 0 10px 22px -14px rgba(168, 64, 42, 0.75);
+  transition: background 0.16s ease, transform 0.16s ease;
+}
+
+.qp__buy::after {
+  content: "→";
+  font-size: 0.95rem;
+  transition: transform 0.16s ease;
+}
+
+.qp__buy:hover {
+  background: var(--accent-dark);
+  color: var(--paper);
+}
+
+.qp__buy:hover::after {
+  transform: translateX(3px);
+}
+
+.post p.quickpick__note {
+  margin: 0.95rem 0 0;
+  max-width: none;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-3);
+}
+
+@media (min-width: 620px) {
+  .quickpick {
+    padding: 1.7rem 1.6rem 1.4rem;
+  }
+  .qp {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.05rem;
+  }
+  .qp__buy {
+    white-space: nowrap;
+  }
+}
