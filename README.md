@@ -70,10 +70,12 @@ the site never shows a dead link.
    actually said), the **Where to buy** recap (`#where-to-buy`), the **Quick answers** section
    with a matching `FAQPage` JSON-LD block in `<head>`, the **Read next** card pointing at the
    previous post, and the **Save this edit** row (Pinterest pin link + `data-copy-link` button).
-   From Post 07 onward, also add the **Quick Pick in 3 Seconds** comparison cards
-   (`<section class="quickpick">`): one row per product with the skin need, the product name,
-   two advantage chips, one caution chip and a direct Amazon button — placed right after the
-   disclosure line, before the intro, so a reader can choose without reading.
+   Every post (Post 01–07) carries the **Quick Pick in 3 Seconds** comparison cards
+   (`<section class="quickpick">`, anchor `#quick-pick`, first chip in the jump bar): one row
+   per product with the reader's need, the product name, two advantage chips, one caution chip
+   and a direct Amazon button — placed right after the disclosure line, before the intro, so a
+   reader can choose without reading. The **Read next** cards carry a "⏱ Quick pick in 3
+   seconds" badge.
 7. Add the URL to `sitemap.xml` and an `<item>` to `feed.xml`.
 8. Commit and push to `main`. GitHub Pages republishes within a minute or two.
 
@@ -116,6 +118,6 @@ Post 04 photographs: Pexels License photos #36220303 by Alec Adriano (hero, Kore
 
 Post 05 photographs are stock photos used under the Pexels License (free for commercial use, no attribution required): Pexels #8329246 by Anna Pou (hero, glass teapot with herbs and honey), #10526110 by Ron Lach (peach drink), #6588622 by ROMAN ODINTSOV (citrus preserve jars), #7138775 by Julia Filirovska (blossom tea), #6569021 by Eva Bronzini (roasted grain tea), #8679376 by Timur Weber (pomegranate juice).
 
-Post 06 visuals are original editorial images generated for Seoul City (AI-generated with the workspace `images` tool, December 2026) — there are no stock-photo IDs: hero (natural daylight Korean glass-skin portrait beside a sheer-curtain window), No.01 (sheer warm nude-beige lip serum glaze close-up), No.02 (muted rosy-pink shimmer lip tint swatch on cream ceramic), No.03 (champagne-opal sparkle on the centre of the eyelid), No.04 (pearlescent primer swatch with violet-gold sheen), No.05 (golden-amber serum drop from a glass dropper onto the back of a hand). The OG card (`assets/img/og-post-pixiedusted.png`) is built from the hero.
+Post 06 visuals are original editorial images generated for Seoul City (AI-generated with the workspace `images` tool, December 2026; hero, No.01 and No.03 refreshed with a new Korean model portrait set on 2026-12-23) — there are no stock-photo IDs: hero (natural daylight Korean glass-skin portrait beside a sheer-curtain window), No.01 (sheer warm nude-beige lip serum glaze close-up), No.02 (muted rosy-pink shimmer lip tint swatch on cream ceramic), No.03 (champagne-opal sparkle on the centre of the eyelid), No.04 (pearlescent primer swatch with violet-gold sheen), No.05 (golden-amber serum drop from a glass dropper onto the back of a hand). The OG card (`assets/img/og-post-pixiedusted.png`) is built from the hero.
 
-Post 07 visuals are original editorial images generated for Seoul City (AI-generated with the workspace `images` tool, 2026-12-21) — there are no stock-photo IDs: hero (a Korean woman in cream cotton pajamas on an ivory linen bed beside a sunlit sheer-curtain window, holding a ceramic mug), No.01 (AESTURA-inspired rich white barrier cream patted onto a cheek), No.02 (translucent hydrogel sheet mask on a cream linen pillow), No.03 (a thin glossy peel-off film lifted from the cheek and jawline), No.04 (pale aqua gel sleeping mask swirl on a cream ceramic dish beside a glass of water and chamomile), No.05 (close-up of relaxed, rosy-berry glossy lips on a linen pillow). The OG card (`assets/img/og-post-slumber-squads.png`) is built from the hero. All six image files are AI-generated styling visuals, not photographs of the actual product packaging.
+Post 07 visuals are original editorial images generated for Seoul City (AI-generated with the workspace `images` tool, 2026-12-21; hero and the four face close-ups refreshed with a new Korean model portrait set on 2026-12-23) — there are no stock-photo IDs: hero (a Korean woman in cream cotton pajamas on an ivory linen bed beside a sunlit sheer-curtain window, holding a ceramic mug), No.01 (AESTURA-inspired rich white barrier cream patted onto a cheek), No.02 (translucent hydrogel sheet mask on a cream linen pillow), No.03 (a thin glossy peel-off film lifted from the cheek and jawline), No.04 (pale aqua gel sleeping mask swirl on a cream ceramic dish beside a glass of water and chamomile), No.05 (close-up of relaxed, rosy-berry glossy lips on a linen pillow). The OG card (`assets/img/og-post-slumber-squads.png`) is built from the hero. All six image files are AI-generated styling visuals, not photographs of the actual product packaging.
